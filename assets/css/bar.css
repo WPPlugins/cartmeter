@@ -1,0 +1,256 @@
+/**
+ * CartMeter — shop side.
+ *
+ * Places: top (strip at the top of every page), cart, checkout, product, mini (mini cart), inline (shortcode).
+ * Looks: light, dark, color. Colors come from --fspbar-color and --fspbar-on-color (set inline).
+ */
+
+.fspbar {
+	--fspbar-color: #16a34a;
+	--fspbar-on-color: #fff;
+	--fspbar-bg: #fff;
+	--fspbar-text: #1d2327;
+	--fspbar-muted: #50575e;
+	--fspbar-track: #e6e8eb;
+	--fspbar-border: #e2e4e7;
+	--fspbar-radius: 10px;
+	--fspbar-wheel: var(--fspbar-bg);
+	box-sizing: border-box;
+	color: var(--fspbar-text);
+	font-size: 15px;
+	line-height: 1.4;
+}
+
+.fspbar *,
+.fspbar *::before,
+.fspbar *::after {
+	box-sizing: border-box;
+}
+
+/* States that show nothing. */
+.fspbar[data-state="none"],
+.fspbar[data-state=""],
+.fspbar--cart[data-state="empty"],
+.fspbar--checkout[data-state="empty"],
+.fspbar--mini[data-state="empty"],
+.fspbar--hide-empty[data-state="empty"] {
+	display: none !important;
+}
+
+.fspbar__inner {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+
+.fspbar__text {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	margin: 0 !important;
+	padding: 0;
+	color: inherit;
+	font-size: inherit;
+	line-height: inherit;
+	text-align: center;
+}
+
+.fspbar__msg strong {
+	font-weight: 700;
+}
+
+.fspbar__msg .woocommerce-Price-amount {
+	white-space: nowrap;
+}
+
+.fspbar__icon {
+	flex: 0 0 auto;
+	width: 20px;
+	height: 20px;
+	color: var(--fspbar-color);
+}
+
+.fspbar__track {
+	position: relative;
+	width: 100%;
+	height: 8px;
+	border-radius: 999px;
+	background: var(--fspbar-track);
+	overflow: visible;
+}
+
+.fspbar__fill {
+	display: block;
+	width: var(--fspbar-p, 0%);
+	max-width: 100%;
+	height: 100%;
+	border-radius: inherit;
+	background: var(--fspbar-color);
+	transition: width 0.6s ease;
+}
+
+.fspbar__mark {
+	position: absolute;
+	top: 50%;
+	inset-inline-start: var(--fspbar-at, 50%);
+	width: 14px;
+	height: 14px;
+	margin-inline-start: -7px;
+	border: 3px solid var(--fspbar-bg);
+	border-radius: 50%;
+	background: var(--fspbar-track);
+	box-shadow: 0 0 0 1px var(--fspbar-border);
+	transform: translateY(-50%);
+}
+
+.fspbar__mark.is-reached {
+	background: var(--fspbar-color);
+	box-shadow: none;
+}
+
+/* Top of every page: a calm strip. */
+
+.fspbar--top {
+	position: relative;
+	z-index: 5;
+	width: 100%;
+	padding: 10px 16px;
+	border-bottom: 1px solid var(--fspbar-border);
+	background: var(--fspbar-bg);
+}
+
+.fspbar--top .fspbar__inner {
+	align-items: center;
+	max-width: 560px;
+	margin: 0 auto;
+}
+
+.fspbar--top .fspbar__track {
+	max-width: 420px;
+	height: 6px;
+}
+
+.fspbar--top.fspbar--light {
+	--fspbar-bg: #f3faf5;
+	--fspbar-border: #dcefe2;
+	--fspbar-track: #dfe9e2;
+	background: color-mix(in srgb, var(--fspbar-color) 7%, #fff);
+	border-bottom-color: color-mix(in srgb, var(--fspbar-color) 18%, #fff);
+}
+
+/* Boxes inside the page: cart, checkout, product, mini cart, shortcode. */
+
+.fspbar--cart,
+.fspbar--checkout,
+.fspbar--product,
+.fspbar--mini,
+.fspbar--inline {
+	margin: 0 0 1.5em;
+	padding: 14px 16px;
+	border: 1px solid var(--fspbar-border);
+	border-radius: var(--fspbar-radius);
+	background: var(--fspbar-bg);
+}
+
+.fspbar--cart .fspbar__text,
+.fspbar--checkout .fspbar__text,
+.fspbar--product .fspbar__text,
+.fspbar--mini .fspbar__text,
+.fspbar--inline .fspbar__text {
+	justify-content: flex-start;
+	text-align: start;
+}
+
+.fspbar--product {
+	margin: 1em 0 1.5em;
+	padding: 12px 14px;
+	font-size: 14px;
+}
+
+.fspbar--mini {
+	margin: 0 0 12px;
+	padding: 10px 12px;
+	font-size: 13px;
+}
+
+/* In the mini cart the light look is just the text and the line, no box. */
+.fspbar--mini.fspbar--light,
+.fspbar--mini.fspbar--light[data-state="done"] {
+	margin: 0;
+	padding: 12px 16px;
+	border: 0;
+	border-radius: 0;
+	background: transparent;
+}
+
+.fspbar--mini .fspbar__track {
+	height: 6px;
+}
+
+.fspbar--mini .fspbar__icon {
+	width: 18px;
+	height: 18px;
+}
+
+/* Dark look. */
+
+.fspbar--dark {
+	--fspbar-bg: #1d2327;
+	--fspbar-text: #f6f7f7;
+	--fspbar-muted: #c3c4c7;
+	--fspbar-track: #3c434a;
+	--fspbar-border: #1d2327;
+}
+
+.fspbar--dark .fspbar__icon {
+	color: color-mix(in srgb, var(--fspbar-color) 70%, #fff);
+}
+
+/* Colored look: the bar color is the background. */
+
+.fspbar--color {
+	--fspbar-bg: var(--fspbar-color);
+	--fspbar-text: var(--fspbar-on-color);
+	--fspbar-track: color-mix(in srgb, var(--fspbar-on-color) 28%, transparent);
+	--fspbar-border: var(--fspbar-color);
+	--fspbar-check: var(--fspbar-color);
+}
+
+.fspbar--color .fspbar__icon {
+	color: var(--fspbar-on-color);
+}
+
+.fspbar--color .fspbar__fill,
+.fspbar--color .fspbar__mark.is-reached {
+	background: var(--fspbar-on-color);
+}
+
+/* Done: a soft green note. */
+
+.fspbar--light[data-state="done"]:not(.fspbar--top) {
+	border-color: color-mix(in srgb, var(--fspbar-color) 35%, #fff);
+	background: color-mix(in srgb, var(--fspbar-color) 6%, #fff);
+}
+
+/* Phones. */
+
+@media (max-width: 600px) {
+	.fspbar {
+		font-size: 14px;
+	}
+
+	.fspbar--top {
+		padding: 8px 12px;
+	}
+
+	.fspbar--top .fspbar__inner {
+		gap: 6px;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.fspbar__fill {
+		transition: none;
+	}
+}

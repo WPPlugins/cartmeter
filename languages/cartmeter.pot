@@ -1,0 +1,520 @@
+# Copyright (C) 2026 Plugin Nest
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: CartMeter – Shipping Progress Bar for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartmeter\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-12T16:36:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: cartmeter\n"
+
+#. Plugin Name of the plugin
+#: cartmeter.php
+msgid "CartMeter – Shipping Progress Bar for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: cartmeter.php
+msgid "https://wordpress.org/plugins/cartmeter/"
+msgstr ""
+
+#. Description of the plugin
+#: cartmeter.php
+msgid "Shows shoppers how much more to spend for free shipping. The bar fills up as they add products, on every page, the cart, checkout and the mini cart."
+msgstr ""
+
+#. Author of the plugin
+#: cartmeter.php
+msgid "Plugin Nest"
+msgstr ""
+
+#. Author URI of the plugin
+#: cartmeter.php
+msgid "https://profiles.wordpress.org/pluginnest/"
+msgstr ""
+
+#: includes/class-admin.php:52
+#: includes/class-admin.php:53
+#: includes/class-admin.php:240
+msgid "CartMeter"
+msgstr ""
+
+#: includes/class-admin.php:67
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:69
+#: includes/class-admin.php:255
+#: includes/class-admin.php:526
+msgid "Get Pro"
+msgstr ""
+
+#: includes/class-admin.php:109
+msgid "You have unsaved changes."
+msgstr ""
+
+#: includes/class-admin.php:130
+msgid "Goal"
+msgstr ""
+
+#: includes/class-admin.php:131
+msgid "Where"
+msgstr ""
+
+#: includes/class-admin.php:132
+msgid "Style"
+msgstr ""
+
+#: includes/class-admin.php:133
+msgid "Help"
+msgstr ""
+
+#: includes/class-admin.php:136
+#: includes/class-admin.php:246
+msgid "Pro"
+msgstr ""
+
+#: includes/class-admin.php:152
+msgid "Sorry, you are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-admin.php:213
+msgid "Shop"
+msgstr ""
+
+#: includes/class-admin.php:214
+msgid "Cart"
+msgstr ""
+
+#: includes/class-admin.php:215
+msgid "Your product"
+msgstr ""
+
+#: includes/class-admin.php:216
+#: includes/class-frontend.php:412
+msgid "Progress to free shipping"
+msgstr ""
+
+#: includes/class-admin.php:217
+msgid "The top bar and the cart page bar are off."
+msgstr ""
+
+#: includes/class-admin.php:218
+msgid "No bar while the cart is empty."
+msgstr ""
+
+#: includes/class-admin.php:234
+msgid "CartMeter settings"
+msgstr ""
+
+#. translators: %s: version number.
+#: includes/class-admin.php:244
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-admin.php:253
+msgid "See it in your shop"
+msgstr ""
+
+#: includes/class-admin.php:265
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-admin.php:275
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-admin.php:308
+msgid "Save changes"
+msgstr ""
+
+#: includes/class-admin.php:312
+#: includes/class-admin.php:314
+msgid "Live preview"
+msgstr ""
+
+#: includes/class-admin.php:316
+msgid "Phone"
+msgstr ""
+
+#: includes/class-admin.php:317
+msgid "Computer"
+msgstr ""
+
+#: includes/class-admin.php:320
+msgid "Cart in the preview"
+msgstr ""
+
+#: includes/class-admin.php:321
+msgid "Empty cart"
+msgstr ""
+
+#: includes/class-admin.php:322
+#: includes/class-admin.php:363
+msgid "On the way"
+msgstr ""
+
+#: includes/class-admin.php:323
+msgid "Reached"
+msgstr ""
+
+#: includes/class-admin.php:326
+msgid "Live preview of the bar"
+msgstr ""
+
+#: includes/class-admin.php:328
+msgid "Changes as you edit. Save to put it live."
+msgstr ""
+
+#: includes/class-admin.php:343
+msgid "Free shipping amount"
+msgstr ""
+
+#: includes/class-admin.php:343
+msgid "The bar fills up as shoppers add products and tells them how much more they need for free shipping."
+msgstr ""
+
+#: includes/class-admin.php:346
+msgid "Amount"
+msgstr ""
+
+#: includes/class-admin.php:349
+msgid "From WooCommerce"
+msgstr ""
+
+#: includes/class-admin.php:349
+msgid "Recommended. Uses the minimum order amount of your Free shipping method in each shipping zone."
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "My own amount"
+msgstr ""
+
+#: includes/class-admin.php:350
+msgid "For free shipping that comes from another plugin."
+msgstr ""
+
+#: includes/class-admin.php:353
+msgid "Free shipping from"
+msgstr ""
+
+#: includes/class-admin.php:353
+msgid "Your shipping settings must give free shipping at this amount too. The bar only shows it."
+msgstr ""
+
+#: includes/class-admin.php:356
+msgid "Free shipping in your shipping zones"
+msgstr ""
+
+#: includes/class-admin.php:360
+msgid "Messages"
+msgstr ""
+
+#: includes/class-admin.php:360
+msgid "{goal} becomes the free shipping amount and {remaining} the amount still missing. Leave a box empty to use the text shown in it."
+msgstr ""
+
+#: includes/class-admin.php:362
+msgid "Cart is empty"
+msgstr ""
+
+#: includes/class-admin.php:364
+msgid "Free shipping reached"
+msgstr ""
+
+#: includes/class-admin.php:383
+msgid "No free shipping with a minimum amount yet."
+msgstr ""
+
+#: includes/class-admin.php:384
+msgid "Open a shipping zone, add the \"Free shipping\" method and choose \"A minimum order amount\". The bar shows up as soon as it is saved."
+msgstr ""
+
+#: includes/class-admin.php:385
+msgid "Open shipping settings"
+msgstr ""
+
+#: includes/class-admin.php:394
+msgid "No free shipping: the bar is hidden for shoppers here."
+msgstr ""
+
+#. translators: %s: amount.
+#: includes/class-admin.php:397
+#, php-format
+msgid "Free over %s"
+msgstr ""
+
+#: includes/class-admin.php:400
+msgid "or with a free shipping coupon"
+msgstr ""
+
+#: includes/class-admin.php:402
+msgid "needs a free shipping coupon too: the bar shows once the coupon is used"
+msgstr ""
+
+#: includes/class-admin.php:404
+msgid "counted before coupon discounts"
+msgstr ""
+
+#: includes/class-admin.php:404
+msgid "counted after coupon discounts"
+msgstr ""
+
+#: includes/class-admin.php:410
+msgid "Change in WooCommerce shipping settings"
+msgstr ""
+
+#: includes/class-admin.php:419
+msgid "Top of every page"
+msgstr ""
+
+#: includes/class-admin.php:419
+msgid "A calm strip above your header."
+msgstr ""
+
+#: includes/class-admin.php:420
+msgid "Show the top bar"
+msgstr ""
+
+#: includes/class-admin.php:421
+msgid "Also when the cart is empty"
+msgstr ""
+
+#: includes/class-admin.php:421
+msgid "New visitors see \"Free shipping on orders over …\"."
+msgstr ""
+
+#: includes/class-admin.php:424
+msgid "Shop pages"
+msgstr ""
+
+#: includes/class-admin.php:424
+msgid "One bar per page: where a page has its own bar, the top bar is not shown there."
+msgstr ""
+
+#: includes/class-admin.php:425
+msgid "Cart page"
+msgstr ""
+
+#: includes/class-admin.php:425
+msgid "Above the products in the cart."
+msgstr ""
+
+#: includes/class-admin.php:426
+msgid "Checkout"
+msgstr ""
+
+#: includes/class-admin.php:426
+msgid "At the top of the checkout. Changes when the shopper picks another country."
+msgstr ""
+
+#: includes/class-admin.php:427
+msgid "Mini cart"
+msgstr ""
+
+#: includes/class-admin.php:427
+msgid "Inside the cart that opens from your header."
+msgstr ""
+
+#: includes/class-admin.php:428
+msgid "Product pages"
+msgstr ""
+
+#: includes/class-admin.php:428
+msgid "Under the Add to cart button."
+msgstr ""
+
+#: includes/class-admin.php:431
+msgid "Anywhere else"
+msgstr ""
+
+#: includes/class-admin.php:432
+msgid "Put this shortcode in any page, post or widget:"
+msgstr ""
+
+#: includes/class-admin.php:443
+msgid "Look"
+msgstr ""
+
+#: includes/class-admin.php:446
+msgid "Bar"
+msgstr ""
+
+#: includes/class-admin.php:449
+msgid "Light"
+msgstr ""
+
+#: includes/class-admin.php:449
+msgid "Soft background, dark text."
+msgstr ""
+
+#: includes/class-admin.php:450
+msgid "Dark"
+msgstr ""
+
+#: includes/class-admin.php:450
+msgid "Dark background, light text."
+msgstr ""
+
+#: includes/class-admin.php:451
+msgid "Colored"
+msgstr ""
+
+#: includes/class-admin.php:451
+msgid "Your bar color as the background."
+msgstr ""
+
+#: includes/class-admin.php:454
+msgid "Bar color"
+msgstr ""
+
+#: includes/class-admin.php:456
+msgid "The color of the filling line. Leave empty for green. Text colors are picked for you so they are easy to read."
+msgstr ""
+
+#: includes/class-admin.php:466
+msgid "How it works"
+msgstr ""
+
+#: includes/class-admin.php:469
+msgid "New visitors see \"Free shipping on orders over …\" at the top of the page."
+msgstr ""
+
+#: includes/class-admin.php:470
+msgid "Each product they add fills the bar and the text says how much is still missing. No page reload needed."
+msgstr ""
+
+#: includes/class-admin.php:471
+msgid "At the amount, the bar turns into \"You get free shipping!\", exactly when WooCommerce gives free shipping."
+msgstr ""
+
+#: includes/class-admin.php:476
+msgid "Good to know"
+msgstr ""
+
+#: includes/class-admin.php:477
+msgid "Shoppers in a zone without free shipping, and carts with only digital products, see no bar."
+msgstr ""
+
+#: includes/class-admin.php:478
+msgid "Works with classic themes and block themes, the Cart and Checkout blocks, and page caching."
+msgstr ""
+
+#: includes/class-admin.php:481
+msgid "Need help?"
+msgstr ""
+
+#. translators: %s: support email link.
+#: includes/class-admin.php:485
+#, php-format
+msgid "Email us at %s and we will reply as soon as we can."
+msgstr ""
+
+#: includes/class-admin.php:488
+msgid "Like the plugin? Please leave a review."
+msgstr ""
+
+#: includes/class-admin.php:491
+msgid "When deleting the plugin"
+msgstr ""
+
+#: includes/class-admin.php:492
+msgid "Remove settings"
+msgstr ""
+
+#: includes/class-admin.php:492
+msgid "Delete this plugin's settings when the plugin is deleted."
+msgstr ""
+
+#: includes/class-admin.php:504
+msgid "Several goals on one bar"
+msgstr ""
+
+#: includes/class-admin.php:504
+msgid "For example free shipping, then a free gift, then 10% off. Each goal is a marker on the bar."
+msgstr ""
+
+#: includes/class-admin.php:505
+msgid "Free gift"
+msgstr ""
+
+#: includes/class-admin.php:505
+msgid "A product of your choice goes into the cart for free when the goal is reached."
+msgstr ""
+
+#: includes/class-admin.php:506
+msgid "Discount reward"
+msgstr ""
+
+#: includes/class-admin.php:506
+msgid "A percent or fixed discount when the cart reaches an amount."
+msgstr ""
+
+#: includes/class-admin.php:507
+msgid "Free shipping without setup"
+msgstr ""
+
+#: includes/class-admin.php:507
+msgid "Pro can make shipping free at the goal, even without a WooCommerce Free shipping method."
+msgstr ""
+
+#: includes/class-admin.php:508
+msgid "Countdown"
+msgstr ""
+
+#: includes/class-admin.php:508
+msgid "Start and end dates for an offer, with \"Ends in 1d 04:12\" on the bar."
+msgstr ""
+
+#: includes/class-admin.php:509
+msgid "Full design"
+msgstr ""
+
+#: includes/class-admin.php:509
+msgid "Every color, size, corners, icon and soft stripes. Keep the top bar on screen while scrolling."
+msgstr ""
+
+#: includes/class-admin.php:510
+msgid "Report"
+msgstr ""
+
+#: includes/class-admin.php:510
+msgid "Orders that reached each goal, gifts and discounts given, and your average order value."
+msgstr ""
+
+#: includes/class-admin.php:515
+msgid "CartMeter Pro"
+msgstr ""
+
+#: includes/class-admin.php:516
+msgid "Everything in the free plugin, plus rewards that make shoppers add one more product."
+msgstr ""
+
+#: includes/class-goal.php:94
+msgid "Rest of the world"
+msgstr ""
+
+#: includes/class-plugin.php:69
+msgid "CartMeter needs WooCommerce. Please install and activate WooCommerce."
+msgstr ""
+
+#. translators: {goal} is replaced with the amount for free shipping. Keep it as it is.
+#: includes/class-settings.php:78
+msgid "Free shipping on orders over {goal}"
+msgstr ""
+
+#. translators: {remaining} is replaced with the amount still missing. Keep it as it is.
+#: includes/class-settings.php:80
+msgid "Add {remaining} more to get free shipping"
+msgstr ""
+
+#: includes/class-settings.php:81
+msgid "You get free shipping!"
+msgstr ""
