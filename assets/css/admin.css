@@ -431,6 +431,136 @@
 	color: var(--fspbar-a-muted);
 }
 
+/* More plugins */
+
+.fspbar-more {
+	padding-bottom: 20px;
+}
+
+.fspbar-more__list {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+	gap: 16px;
+	margin: 14px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.fspbar-more__item {
+	display: flex;
+	gap: 16px;
+	margin: 0;
+	padding: 18px;
+	border: 1px solid var(--fspbar-a-border);
+	border-radius: 12px;
+}
+
+.fspbar-more__icon {
+	flex: none;
+	width: 64px;
+	height: 64px;
+	border-radius: 14px;
+}
+
+.fspbar-more__body {
+	flex: 1;
+	min-width: 0;
+}
+
+.fspbar-more__name {
+	margin: 2px 0 0;
+	font-size: 15px;
+}
+
+.fspbar-more__what {
+	margin: 2px 0 0;
+	color: var(--fspbar-a-muted);
+}
+
+.fspbar-more__line {
+	margin: 10px 0 14px;
+}
+
+.fspbar-more__actions {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 14px;
+}
+
+.fspbar-more__state {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	color: var(--fspbar-a-green);
+	font-weight: 600;
+}
+
+.fspbar-more__state::before {
+	content: "";
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: currentColor;
+}
+
+.fspbar-more__state--off {
+	color: var(--fspbar-a-muted);
+}
+
+@media (max-width: 600px) {
+	.fspbar-more__list {
+		grid-template-columns: 1fr;
+	}
+
+	.fspbar-more__item {
+		padding: 14px;
+	}
+
+	.fspbar-more__icon {
+		width: 48px;
+		height: 48px;
+		border-radius: 11px;
+	}
+}
+
+/* Need a plugin like this? */
+
+.fspbar-hire {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px 24px;
+	padding-bottom: 20px;
+	border-color: #bbf7d0;
+	background: linear-gradient(135deg, #f6fdf8, #ecfbf1);
+}
+
+.fspbar-hire__body .fspbar-card__text {
+	margin: 0;
+}
+
+.fspbar-hire .fspbar-hire__button {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	border-color: var(--fspbar-a-brand);
+	color: var(--fspbar-a-brand);
+	font-weight: 600;
+}
+
+.fspbar-hire .fspbar-hire__button:hover,
+.fspbar-hire .fspbar-hire__button:focus {
+	border-color: var(--fspbar-a-brand);
+	background: var(--fspbar-a-brand);
+	color: #fff;
+}
+
+.fspbar-hire__icon {
+	flex: none;
+}
+
 /* Save bar */
 
 .fspbar-savebar {

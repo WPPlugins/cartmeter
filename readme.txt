@@ -4,7 +4,7 @@ Tags: free shipping, progress bar, woocommerce, cart, shipping
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -105,6 +105,10 @@ No. The plugin does not track visitors and does not connect to any outside servi
 5. Settings: the amount found in each shipping zone, with live preview.
 
 == Changelog ==
+
+= 1.0.1 =
+* New "More plugins" tab: our other free WooCommerce plugins, installed with WordPress's own installer.
+* Help tab: a link for shops that need a custom plugin.
 
 = 1.0.0 =
 * First release.

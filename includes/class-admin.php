@@ -100,6 +100,7 @@ class Admin {
 			return;
 		}
 		wp_enqueue_style( 'wp-color-picker' );
+		add_thickbox(); // "More details" on the More plugins tab opens WordPress's own plugin window.
 		wp_enqueue_style( 'fspbar-admin', FSPBAR_URL . 'assets/css/admin.css', array(), FSPBAR_VERSION );
 		wp_enqueue_script( 'fspbar-admin', FSPBAR_URL . 'assets/js/admin.js', array( 'jquery', 'wp-color-picker' ), FSPBAR_VERSION, array( 'in_footer' => true ) );
 		wp_add_inline_script(
@@ -141,7 +142,11 @@ class Admin {
 		 *
 		 * @param array $tabs ID => label.
 		 */
-		return apply_filters( 'fspbar_admin_tabs', $tabs );
+		$tabs = apply_filters( 'fspbar_admin_tabs', $tabs );
+
+		// Always last: our other free plugins.
+		$tabs['more'] = __( 'More plugins', 'cartmeter' );
+		return $tabs;
 	}
 
 	/**
@@ -488,9 +493,21 @@ class Admin {
 		echo '</p><p class="fspbar-card__text"><a href="https://wordpress.org/support/plugin/cartmeter/reviews/#new-post" target="_blank" rel="noopener">' . esc_html__( 'Like the plugin? Please leave a review.', 'cartmeter' ) . '</a></p>';
 		self::card_end();
 
+		More_Plugins::hire_box();
+
 		self::card_start( __( 'When deleting the plugin', 'cartmeter' ) );
 		self::toggle( 'delete_data', __( 'Remove settings', 'cartmeter' ), $s['delete_data'], __( 'Delete this plugin\'s settings when the plugin is deleted.', 'cartmeter' ) );
 		self::card_end();
+	}
+
+	/**
+	 * More plugins tab.
+	 *
+	 * @param array $s Settings.
+	 */
+	private static function tab_more( array $s ) {
+		unset( $s );
+		More_Plugins::render();
 	}
 
 	/**

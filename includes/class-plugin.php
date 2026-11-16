@@ -42,7 +42,7 @@ final class Plugin {
 			return;
 		}
 
-		foreach ( array( 'class-settings.php', 'class-goal.php', 'class-frontend.php', 'class-admin.php' ) as $file ) {
+		foreach ( array( 'class-settings.php', 'class-goal.php', 'class-frontend.php', 'class-admin.php', 'class-more-plugins.php' ) as $file ) {
 			require_once FSPBAR_DIR . 'includes/' . $file;
 		}
 
