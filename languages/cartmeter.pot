@@ -2,40 +2,40 @@
 # This file is distributed under the GPL-2.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: CartMeter – Shipping Progress Bar for WooCommerce 1.0.2\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartmeter\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-24T22:05:34+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-11T07:04:50+00:00\n"
+"Project-Id-Version: CartMeter – Shipping Progress Bar for WooCommerce 1.0.3\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cartmeter\n"
 "X-Domain: cartmeter\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: cartmeter.php
+#: cartmeter.php:3
 msgid "CartMeter – Shipping Progress Bar for WooCommerce"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: cartmeter.php
+#: cartmeter.php:4
 msgid "https://wordpress.org/plugins/cartmeter/"
 msgstr ""
 
 #. Description of the plugin
-#: cartmeter.php
+#: cartmeter.php:5
 msgid "Shows shoppers how much more to spend for free shipping. The bar fills up as they add products, on every page, the cart, checkout and the mini cart."
 msgstr ""
 
 #. Author of the plugin
-#: cartmeter.php
+#: cartmeter.php:10
 msgid "Plugin Nest"
 msgstr ""
 
 #. Author URI of the plugin
-#: cartmeter.php
+#: cartmeter.php:11
 msgid "https://profiles.wordpress.org/pluginnest/"
 msgstr ""
 
@@ -506,107 +506,112 @@ msgid "Rest of the world"
 msgstr ""
 
 #: includes/class-more-plugins.php:39
-msgid "Side cart"
+msgid "Back in stock alerts"
 msgstr ""
 
 #: includes/class-more-plugins.php:40
-msgid "A cart that slides in after Add to cart. Shoppers change quantities and check out without leaving the page."
+msgid "Shoppers leave their email on a sold-out product. When it is back in stock, they get one email by itself."
 msgstr ""
 
 #: includes/class-more-plugins.php:45
-msgid "Shipping progress bar"
+msgid "Side cart"
 msgstr ""
 
 #: includes/class-more-plugins.php:46
-msgid "Shows shoppers how much more to spend for free shipping. The bar fills up as they add products."
+msgid "A cart that slides in after Add to cart. Shoppers change quantities and check out without leaving the page."
 msgstr ""
 
 #: includes/class-more-plugins.php:51
-msgid "Sticky add to cart bar"
+msgid "Shipping progress bar"
 msgstr ""
 
 #: includes/class-more-plugins.php:52
-msgid "Keeps the Add to cart button on screen while shoppers scroll down a product page."
+msgid "Shows shoppers how much more to spend for free shipping. The bar fills up as they add products."
 msgstr ""
 
 #: includes/class-more-plugins.php:57
-msgid "Buy Now button and quick order form"
+msgid "Sticky add to cart bar"
 msgstr ""
 
 #: includes/class-more-plugins.php:58
+msgid "Keeps the Add to cart button on screen while shoppers scroll down a product page."
+msgstr ""
+
+#: includes/class-more-plugins.php:63
+msgid "Buy Now button and quick order form"
+msgstr ""
+
+#: includes/class-more-plugins.php:64
 msgid "Shoppers skip the cart and checkout: one short form, and you get a normal WooCommerce order. Made for cash on delivery."
 msgstr ""
 
-#: includes/class-more-plugins.php:91
+#: includes/class-more-plugins.php:97
 msgid "More plugins from Plugin Nest"
 msgstr ""
 
-#: includes/class-more-plugins.php:92
+#: includes/class-more-plugins.php:98
 msgid "From the makers of CartMeter. Free on WordPress.org, and each one adds one useful thing to your shop."
 msgstr ""
 
-#: includes/class-more-plugins.php:118
+#: includes/class-more-plugins.php:124
 msgid "Need a plugin like this?"
 msgstr ""
 
-#: includes/class-more-plugins.php:119
+#: includes/class-more-plugins.php:125
 msgid "We build custom WordPress and WooCommerce plugins."
 msgstr ""
 
-#: includes/class-more-plugins.php:122
+#: includes/class-more-plugins.php:128
 msgid "Get a free quote"
 msgstr ""
 
-#: includes/class-more-plugins.php:123
+#: includes/class-more-plugins.php:129
 msgid "(opens in a new tab)"
 msgstr ""
 
-#: includes/class-more-plugins.php:140
+#: includes/class-more-plugins.php:146
 msgid "Active"
 msgstr ""
 
-#: includes/class-more-plugins.php:141
+#: includes/class-more-plugins.php:147
 msgid "Open settings"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/class-more-plugins.php:158
+#: includes/class-more-plugins.php:164
 #, php-format
 msgid "Activate %s"
 msgstr ""
 
-#. translators: %s: plugin name.
-#: includes/class-more-plugins.php:158
+#: includes/class-more-plugins.php:164
 msgid "Activate"
 msgstr ""
 
-#: includes/class-more-plugins.php:160
+#: includes/class-more-plugins.php:166
 msgid "Installed"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/class-more-plugins.php:188
+#: includes/class-more-plugins.php:194
 #, php-format
 msgid "Install %s now"
 msgstr ""
 
-#. translators: %s: plugin name.
-#: includes/class-more-plugins.php:188
+#: includes/class-more-plugins.php:194
 msgid "Install now"
 msgstr ""
 
 #. translators: %s: plugin name.
-#: includes/class-more-plugins.php:190
+#: includes/class-more-plugins.php:196
 #, php-format
 msgid "More details about %s"
 msgstr ""
 
-#. translators: %s: plugin name.
-#: includes/class-more-plugins.php:190
+#: includes/class-more-plugins.php:196
 msgid "More details"
 msgstr ""
 
-#: includes/class-more-plugins.php:194
+#: includes/class-more-plugins.php:200
 msgid "See it on WordPress.org"
 msgstr ""
 
