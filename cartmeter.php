@@ -3,7 +3,7 @@
  * Plugin Name:          CartMeter – Shipping Progress Bar for WooCommerce
  * Plugin URI:           https://wordpress.org/plugins/cartmeter/
  * Description:          Shows shoppers how much more to spend for free shipping. The bar fills up as they add products, on every page, the cart, checkout and the mini cart.
- * Version:              1.0.4
+ * Version:              1.0.5
  * Requires at least:    6.5
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -14,14 +14,14 @@
  * Text Domain:          cartmeter
  * Domain Path:          /languages
  * WC requires at least: 8.5
- * WC tested up to:      11.3
+ * WC tested up to:      11.4
  *
  * @package FreeShippingProgressBar
  */
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'FSPBAR_VERSION', '1.0.4' );
+define( 'FSPBAR_VERSION', '1.0.5' );
 define( 'FSPBAR_FILE', __FILE__ );
 define( 'FSPBAR_DIR', plugin_dir_path( __FILE__ ) );
 define( 'FSPBAR_URL', plugin_dir_url( __FILE__ ) );

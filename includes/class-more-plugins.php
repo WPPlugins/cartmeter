@@ -34,6 +34,12 @@ final class More_Plugins {
 	 */
 	public static function plugins() {
 		return array(
+			'cartbond'        => array(
+				'name'     => 'CartBond',
+				'what'     => __( 'Advance payment for cash on delivery', 'cartmeter' ),
+				'line'     => __( 'Cash on delivery buyers pay a small advance online. The rest is paid in cash when the parcel arrives.', 'cartmeter' ),
+				'settings' => 'admin.php?page=cartbond',
+			),
 			'cartfence'       => array(
 				'name'     => 'CartFence',
 				'what'     => __( 'Fake order blocker for cash on delivery', 'cartmeter' ),
